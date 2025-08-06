@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>회원가입</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+        }
+  
+        #inforMaTion {
+            display: flex;
+            position: relative;
+            justify-content: center;
+            align-items: center;
+        }
+        .inforMaTion > img {
+            position: absolute;
+            z-index: -1;
+            opacity: 0.5 
+            
+        }
+        
+        .details {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            display: flex;
+            gap: 10px;
+        }
+      
+        .details > div > input{
+            display: block;
+            flex-wrap: wrap;
+            border-radius: 5px;
+            padding: 18px 60px;
+            margin-bottom: 10px;
+            border: 1px solid ivory;
+            border-color: ivory;
+            
+        }   
+        
+        .details > button {
+            display: inline-block;
+            flex-wrap: wrap;
+            padding: 5px 25px;
+            margin-left: 35px;
+            font-style: italic;
+            color: lightcoral;
+            background: ivory;
+            border-radius: 5px;
+            border: 0cap;
+            cursor: pointer;
+        }
+
+        #inforMaTion > .details {
+            display: inline-block;
+            text-decoration: none;
+        }
+        a > button {
+            padding: 5px 20px;
+            margin-left: 15px;
+            font-style: italic;
+            color: lightcoral;
+            background: ivory;
+            border-radius: 5px;
+            border: 1px solid ivory;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+    <div id="inforMaTion" >
+        <img src="./Login/img/jo.png" alt="이미지" width="100%" height="100%">
+        <form class="details" action="#">
+            <div>
+                <input type="text" name="userId" placeholder="아이디">
+                <input type="password" name="userPw" placeholder="비밀번호">
+                <input type="text" name="userName" placeholder="이름">
+                <input type="text" name="userNumber" placeholder="핸드폰 번호">
+            </div>
+            <button type="submit" onclick="location.href='./mainpage/html/mainpage.html'">Join</button>
+            <a href="./loginform.html">
+                <button type="button">Cancel</button>
+            </a>
+        </form>
+    </div>
+    <script src="./Login/services/js/join.js"></script>
+</body>
+</html>

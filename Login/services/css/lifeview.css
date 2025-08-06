@@ -1,0 +1,45 @@
+body {
+    background-image: url(/mainpage/img/background.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+}
+h4 {
+    font-family: "Noto Sans", serif;
+    color: lightcoral;
+    margin-left: 20px;
+}
+.main-btn {
+    cursor: pointer;
+    color: lightcoral;
+    font-family: "Noto Sans", serif;
+    background: ivory;
+    border-radius: 5px;
+    border: 1px solid ivory;
+    margin-top: 10px;
+    margin-left: 20px;
+    padding: 6px 14px;
+}
+
+
+
+.input {
+    padding: 15px 100px;
+    border-radius: 8px;
+    margin-left: 20px;
+    border: 1px solid ivory;
+    font-family: "Noto Sans", serif;
+}
+
+.write-btn {
+    cursor: pointer;
+    color: lightcoral;
+    font-family: "Noto Sans", serif;
+    font-size: 17px;
+    background: ivory;
+    border-radius: 5px;
+    border: 1px solid ivory;
+    padding: 5px 12px;
+}
+
+
+

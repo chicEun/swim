@@ -1,0 +1,110 @@
+*{
+    padding: 0;
+    margin: 0;
+}
+#listContainer {
+    display: flex;
+    position: relative; 
+}
+
+#listContainer > img {
+    position: static; 
+    z-index: -1;
+}
+
+.container {
+    position: absolute;
+    width: 650px;  
+    top: 15%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    
+}
+
+
+h4 {
+    font-family: 'TTBookendBatangR';
+    padding-left: 60px;
+    font-size: 25px;
+    color: rgb(216, 118, 82);
+    margin-left: 20px;
+    margin: 20px;
+    
+}
+.main-btn {
+    cursor: pointer;
+    color: rgb(208, 66, 14);
+    font-family: "Noto Sans", serif;
+    font-weight: 400px;
+    background:  rgb(221, 201, 154);
+    border-radius: 5px;
+    border: 1px solid rgb(221, 201, 154);
+    margin-top: 10px;
+    margin-left: 20px;
+    padding: 6px 14px;
+}
+
+
+
+.input {
+    height: 40px;
+    width: 400px;
+    padding-left: 70px;
+    opacity: 0.5;
+    /* padding: 15px 100px; */
+    border-radius: 8px;
+    margin-left: 20px;
+    border: 1px solid rgb(221, 201, 154);
+    font-family: "Noto Sans", serif;
+}
+
+.write-btn {
+    cursor: pointer;
+    color: rgb(208, 66, 14);
+    font-family: "Noto Sans", serif;
+    background: rgb(221, 201, 154);
+    border-radius: 5px;
+    border: 1px solid rgb(221, 201, 154);
+    padding: 5px 12px;
+}
+
+.comment-row > .comment-row-list {
+    display: flex;
+    flex-direction: row;
+    margin-top: 25px;
+    gap: 30px
+}
+
+.comment-content {
+    display: flex;
+    flex-direction: row;
+    font-family: 'TTBookendBatangR';
+    gap: 40px;
+    padding-top: 10px 3px;
+    
+}
+
+.delete-btn{
+    font-family: "Noto Sans", serif;
+    color: rgb(208, 66, 14);
+    background: rgb(221, 201, 154);
+    border: 1px solid rgb(221, 201, 154);
+    border-radius: 5px;
+    padding: 2px;
+    gap: 10px;
+}
+
+@font-face {
+    font-family: 'TTBookendBatangR';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2410-2@1.0/TTBookendBatangR.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
+
+
+
+/* background-image: url(/mainpage/img/background.png);
+background-repeat: no-repeat;
+background-size: cover;
+} */

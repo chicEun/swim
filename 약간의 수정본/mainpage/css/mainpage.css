@@ -1,0 +1,115 @@
+* {
+    padding: 0;
+    margin: 0;
+}
+
+body {
+    background-image: url(/mainpage/img/background.png);
+}
+
+.head-main {
+    display: flex;
+    color: lightcoral;
+    margin-top: 30px;
+    margin-left: 40px;
+    font-family: 'TTBookendBatangR';
+    font-size: 42px;
+}
+
+.head-main > a {
+    text-decoration: none;
+    margin-left: 800px;
+    color: lightcoral;
+    font-family: 'TTBookendBatangR';
+    font-size: 18px;
+    height: 25px;
+}
+
+.photo-grid {
+    max-width: 1400px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    padding: 20px; 
+    width: 100%;
+    padding: auto;
+    opacity: 0.7;
+}
+
+.photo-item {
+    position: relative;
+}
+.photo-item > img {
+    border-radius: 8px;
+    margin-top: 15px;
+}
+
+.photo {
+    display: flex; 
+    flex-direction: column;
+ 
+}
+.photo > .photo-item > img {
+    width: 650px;
+    height: 296px; 
+} 
+
+.photo1 > .photo-item > img{
+    width: 400px;
+}
+.photo2 > .caption{
+    right: 650px;
+}
+.photo2 {
+    display: flex;
+}
+.photo2 > .photo-item {
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.photo2 > .photo-item > img {
+    width: 522px;
+    height: 265px;
+    margin-right: 20px;
+}
+
+.photo3 {
+    display: flex;
+}
+.photo3 > .photo-item {
+    flex-wrap: wrap;
+    flex-direction: row;
+}
+
+.photo3 > .photo-item > img {
+    width: 522px;
+    height: 265px;
+    margin-right: 20px;
+}
+
+.caption {
+    font-family: 'TTBookendBatangR';
+    font-size: 20px;
+    cursor: pointer;
+    position: absolute;
+    text-decoration: none;
+    top: 45px;
+    right: 40px;
+    color: white;
+    text-shadow: 1px 0 lightgray;
+}
+
+.side-bar {
+    font-family: "Noto Sans", serif;
+    text-decoration: none;
+    text-align: center;
+    position: sticky;
+}
+@font-face {
+    font-family: 'TTBookendBatangR';
+    src: url('https://fastly.jsdelivr.net/gh/projectnoonnu/2410-2@1.0/TTBookendBatangR.woff2') format('woff2');
+    font-weight: 400;
+    font-style: normal;
+}
+
